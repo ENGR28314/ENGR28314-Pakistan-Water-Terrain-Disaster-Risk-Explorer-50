@@ -1,0 +1,9 @@
+# Optional extras for the added sections. The app runs without them (the matching features show a notice).
+#   pip install -r requirements-ext-optional.txt
+# Satellite SEBAL via Google Earth Engine (section "SEBAL (GEE) & Agentic Assessment")
+earthengine-api>=1.6,<2
+geemap>=0.36,<1
+geopandas>=1.0,<2
+streamlit-folium>=0.25,<1
+shapely>=2.0,<3
+pyogrio>=0.10,<1
